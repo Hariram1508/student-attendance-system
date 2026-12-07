@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn-primary {
+  @apply bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition disabled:opacity-50;
+}
+.btn-danger {
+  @apply bg-red-500 text-white px-3 py-1 rounded-lg hover:bg-red-600 transition;
+}
+.btn-status {
+  @apply px-3 py-1 rounded-lg border text-sm font-semibold transition;
+}
+.input {
+  @apply border border-slate-300 rounded-lg px-3 py-2 w-full focus:outline-none focus:ring-2 focus:ring-indigo-400;
+}
+.card {
+  @apply bg-white rounded-xl shadow p-5;
+}
